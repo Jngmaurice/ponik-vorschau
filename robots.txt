@@ -1,0 +1,8 @@
+# Entwurf: Vorschau ist für Suchmaschinen gesperrt. Vor dem Livegang ersetzen (siehe README).
+User-agent: *
+Disallow: /
+
+# Nach dem Livegang:
+# User-agent: *
+# Allow: /
+# Sitemap: https://www.ponik.de/sitemap.xml
